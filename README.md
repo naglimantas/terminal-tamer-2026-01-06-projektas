@@ -1,15 +1,21 @@
-# terminal-tamer-2026-01-06-projektas
+# Terminal Tamer
 
-Šis Python žaidimas leidžia pasirinkti personažą (pvz., Squirtle, Pikachu, Charmander) ir matyti jo ASCII atvaizdą. Žaidime taip pat yra priešų su skirtingais elementais (vanduo, ugnis, elektra) ir elementų pranašumai: vienas elementas gali būti stipresnis prieš kitą.
+A turn-based battle game that runs in the terminal, made in Python. Pick Squirtle, Pikachu or Charmander and fight enemies drawn in ASCII art.
 
-Reikalingos programos / failai
+## How it works
 
-Python (rekomenduojama 3.8 arba naujesnė versija)
+- In a fight you can attack, use a special move, use an item (health potion or bomb) or run away
+- Water beats fire, fire beats electric, electric beats water. Special moves do 1.5x damage if you have the advantage
+- Enemies get tougher the more you win, and after 5 wins you fight bosses
 
-Paleidimas:
+## How to run
 
-Įdiek Python.
+Needs Python 3, no extra libraries.
 
-Atsisiųsk žaidimo .py failą.
+```
+python projektas_terminal_tamer.py
+```
 
-Paleisk žaidimą.
+Type `play` to start a battle or `exit` to quit.
+
+Made at Code Academy.
